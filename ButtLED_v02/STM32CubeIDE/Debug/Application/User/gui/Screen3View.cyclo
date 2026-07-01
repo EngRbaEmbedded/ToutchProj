@@ -1,0 +1,12 @@
+Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+Screen3View.cpp:14:6:virtual void Screen3View::tearDownScreen()	1
+Screen3View.cpp:19:6:virtual void Screen3View::ToggleLED_RED_ON()	1
+Screen3View.cpp:24:6:virtual void Screen3View::ToggleLED_RED_OFF()	1
+Screen3View.cpp:29:6:virtual void Screen3View::ToggleLED_GREEN_ON()	1
+Screen3View.cpp:34:6:virtual void Screen3View::ToggleLED_GREEN_OFF()	1
+Screen3View.hpp:11:13:Screen3View::~Screen3View()	1
+Screen3View.hpp:11:13:virtual Screen3View::~Screen3View()	1
+Screen3View.cpp:4:1:Screen3View::Screen3View()	1
+Screen3View.cpp:9:6:virtual void Screen3View::setupScreen()	1

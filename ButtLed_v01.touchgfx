@@ -1,0 +1,204 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "CanvasBufferSize": 3600,
+        "Components": [
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper1",
+            "Width": 240,
+            "Height": 320,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\dark_theme_images_backgrounds_240x320_carbon.png",
+            "LockBitmapToCenter": true,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 120.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2",
+            "X": 88,
+            "Width": 53,
+            "Height": 130,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_content_bolt_23_61_000000.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 15.0,
+            "YBitmapPosition": 34.5,
+            "Scale": 1.9,
+            "LockOrigoToCenter": true,
+            "XOrigo": 26.5,
+            "YOrigo": 65.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "Line",
+            "Name": "line1",
+            "Y": -10,
+            "Width": 240,
+            "Height": 20,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 7.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2",
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2_1",
+            "X": 233,
+            "Y": 10,
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_1",
+            "Y": 266,
+            "Width": 240,
+            "Height": 54,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 100.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 57,
+            "Y": 276,
+            "Width": 127,
+            "Height": 36,
+            "TextId": "__SingleUse_VLZR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 142,
+              "Green": 143,
+              "Blue": 147
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 95,
+            "Y": 205,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "greenled.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2",
+            "X": 95,
+            "Y": 205,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "redled.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleButton1",
+            "X": 35,
+            "Y": 130,
+            "Width": 170,
+            "Height": 60,
+            "Pressed": "__generated\\glass_theme_images_widgets_togglebutton_large_rounded_text_on_action.png",
+            "Released": "__generated\\glass_theme_images_widgets_togglebutton_large_rounded_text_off_normal.png"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "toggleButton1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "ButtLed_v01",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F429/439",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../STM32F429I_DISCO_REV_D01.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "Vector"
+    ]
+  },
+  "Version": "4.21.3",
+  "CreatedBy": "4.21.3"
+}

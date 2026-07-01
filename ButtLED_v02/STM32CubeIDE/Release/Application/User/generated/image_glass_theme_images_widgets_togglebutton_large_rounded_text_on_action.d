@@ -1,0 +1,4 @@
+Application/User/generated/image_glass_theme_images_widgets_togglebutton_large_rounded_text_on_action.o: \
+ D:/Users/f79664d/Desktop/ToutchProj/ButtLED_v02/TouchGFX/generated/images/src/__generated/image_glass_theme_images_widgets_togglebutton_large_rounded_text_on_action.cpp \
+ ../../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/Config.hpp
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/Config.hpp:

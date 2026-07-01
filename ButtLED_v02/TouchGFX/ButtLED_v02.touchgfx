@@ -1,0 +1,866 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "CanvasBufferSize": 3600,
+        "Components": [
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper1",
+            "Width": 240,
+            "Height": 320,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\dark_theme_images_backgrounds_240x320_hive.png",
+            "LockBitmapToCenter": true,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 120.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_1",
+            "Width": 240,
+            "Height": 9,
+            "Color": {
+              "Red": 231,
+              "Green": 195,
+              "Blue": 255
+            },
+            "StartY": 6.9,
+            "EndX": 240.0,
+            "EndY": 0.1,
+            "LineWidth": 100.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 29,
+            "Y": 9,
+            "Width": 182,
+            "Height": 44,
+            "TextId": "__SingleUse_X1AS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 231,
+              "Green": 195,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1",
+            "X": -12,
+            "Y": 80,
+            "Width": 264,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_normal.png",
+            "TextId": "__SingleUse_HMEQ",
+            "ReleasedColor": {
+              "Red": 12,
+              "Green": 14,
+              "Blue": 18
+            },
+            "PressedColor": {
+              "Red": 24,
+              "Green": 27,
+              "Blue": 31
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\medium_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1_1",
+            "X": -12,
+            "Y": 120,
+            "Width": 264,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_normal.png",
+            "TextId": "__SingleUse_IVWF",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 24,
+              "Green": 27,
+              "Blue": 31
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\medium_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1_2",
+            "X": -12,
+            "Y": 160,
+            "Width": 264,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_normal.png",
+            "TextId": "__SingleUse_5HL5",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\medium_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1_3",
+            "X": -12,
+            "Y": 200,
+            "Width": 264,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_normal.png",
+            "TextId": "__SingleUse_QO4C",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\medium_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1_4",
+            "X": -12,
+            "Y": 240,
+            "Width": 264,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_medium_round_normal.png",
+            "TextId": "__SingleUse_FXE7",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\medium_round_normal.json"
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2_1",
+            "X": 29,
+            "Y": 31,
+            "Width": 182,
+            "Height": 67,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_content_bolt_67_153_E0BDF8.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 57.5,
+            "YBitmapPosition": -43.0,
+            "ZAngle": 1.3,
+            "Scale": 0.8,
+            "LockOrigoToCenter": true,
+            "XOrigo": 91.0,
+            "YOrigo": 33.5,
+            "ZOrigo": 2000.0,
+            "CameraDistance": 2000.0
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen2"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen2",
+        "CanvasBufferSize": 3600,
+        "Components": [
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper1",
+            "Width": 240,
+            "Height": 320,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\dark_theme_images_backgrounds_240x320_wavy_lines.png",
+            "LockBitmapToCenter": true,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 120.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1",
+            "X": 15,
+            "Y": 74,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_disabled.png",
+            "Released": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_inactive.png",
+            "TextId": "__SingleUse_ZNJI",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1_1",
+            "X": 127,
+            "Y": 74,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_disabled.png",
+            "Released": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_inactive.png",
+            "TextId": "__SingleUse_UWZ7",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1",
+            "Y": 310,
+            "Width": 240,
+            "Height": 20,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 7.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2_1",
+            "X": 233,
+            "Y": 10,
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2",
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_1",
+            "Width": 240,
+            "Height": 54,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 100.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 33,
+            "Width": 175,
+            "Height": 52,
+            "TextId": "__SingleUse_R3EZ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 90,
+              "Green": 93,
+              "Blue": 96
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 88,
+            "Y": 125,
+            "Width": 65,
+            "Height": 160,
+            "RelativeFilename": "Capture_1_50.png"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen1"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel1_1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen3"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen3",
+        "CanvasBufferSize": 3600,
+        "Components": [
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper1",
+            "Width": 240,
+            "Height": 320,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\dark_theme_images_backgrounds_240x320_carbon.png",
+            "LockBitmapToCenter": true,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 120.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2_1",
+            "X": 67,
+            "Y": 161,
+            "Width": 44,
+            "Height": 111,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_content_bolt_23_61_000000.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 10.5,
+            "YBitmapPosition": 25.0,
+            "Scale": 1.2,
+            "LockOrigoToCenter": true,
+            "XOrigo": 22.0,
+            "YOrigo": 55.5,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2_3",
+            "X": 67,
+            "Y": 66,
+            "Width": 44,
+            "Height": 111,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_content_bolt_23_61_000000.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 10.5,
+            "YBitmapPosition": 25.0,
+            "Scale": 1.2,
+            "LockOrigoToCenter": true,
+            "XOrigo": 22.0,
+            "YOrigo": 55.5,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "Line",
+            "Name": "line1",
+            "Y": -10,
+            "Width": 240,
+            "Height": 20,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 7.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2",
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_2_1",
+            "X": 233,
+            "Y": 10,
+            "Width": 15,
+            "Height": 320,
+            "EndY": 340.0,
+            "LineWidth": 14.3,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "Line",
+            "Name": "line1_1",
+            "Y": 266,
+            "Width": 240,
+            "Height": 54,
+            "StartY": 10.5,
+            "EndX": 240.0,
+            "EndY": 10.5,
+            "LineWidth": 100.0,
+            "LineEndingStyle": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 68,
+            "Y": 276,
+            "Width": 101,
+            "Height": 33,
+            "TextId": "__SingleUse_FBSV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 90,
+              "Green": 93,
+              "Blue": 96
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1",
+            "X": 17,
+            "Y": 22,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_disabled.png",
+            "Released": "__generated\\dark_theme_images_widgets_button_regular_height_36_tiny_rounded_inactive.png",
+            "TextId": "__SingleUse_MHS3",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "Image",
+            "Name": "image4",
+            "X": 18,
+            "Y": 191,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "green.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image3",
+            "X": 18,
+            "Y": 191,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "gray.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2",
+            "X": 19,
+            "Y": 96,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "red.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 19,
+            "Y": 96,
+            "Width": 50,
+            "Height": 50,
+            "RelativeFilename": "gray.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel2",
+            "X": 96,
+            "Y": 65,
+            "Width": 150,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+            "TextId": "__SingleUse_GCYS",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 56,
+              "Green": 52,
+              "Blue": 52
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel3",
+            "X": 95,
+            "Y": 105,
+            "Width": 150,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+            "TextId": "__SingleUse_70RE",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 56,
+              "Green": 52,
+              "Blue": 52
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel5",
+            "X": 95,
+            "Y": 201,
+            "Width": 150,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+            "TextId": "__SingleUse_CO7X",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 56,
+              "Green": 52,
+              "Blue": 52
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel4",
+            "X": 95,
+            "Y": 160,
+            "Width": 150,
+            "Height": 80,
+            "Pressed": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+            "Released": "__generated\\glass_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+            "TextId": "__SingleUse_3A9C",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 56,
+              "Green": 52,
+              "Blue": 52
+            },
+            "TextRotation": "0",
+            "Preset": "glass_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2",
+            "X": 133,
+            "Y": -10,
+            "Width": 95,
+            "Height": 105,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_action_api_48_48_CBCBCB.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 23.5,
+            "YBitmapPosition": 28.5,
+            "Scale": 1.3,
+            "LockOrigoToCenter": true,
+            "XOrigo": 47.5,
+            "YOrigo": 52.5,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper3",
+            "X": 153,
+            "Y": 15,
+            "Width": 57,
+            "Height": 57,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\icon_theme_images_image_crop_din_50_50_D6D6D6.svg.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 3.5,
+            "YBitmapPosition": 3.5,
+            "Scale": 1.1,
+            "LockOrigoToCenter": true,
+            "XOrigo": 28.5,
+            "YOrigo": 28.5,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel2"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED_RED_ON"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen1"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel4"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED_GREEN_ON"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel2"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "image2"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel2"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "image1"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel3"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "image1"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel3"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "image2"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel4"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "image4"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel4"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "image3"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel5"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "image4"
+            }
+          },
+          {
+            "InteractionName": "Interaction12",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel5"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "image3"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel3"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED_RED_OFF"
+            }
+          },
+          {
+            "InteractionName": "Interaction15",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "buttonWithLabel5"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED_GREEN_OFF"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "ButtLED_v02",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F429/439",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../STM32F429I_DISCO_REV_D01.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "Vector"
+    ]
+  },
+  "Version": "4.21.3",
+  "CreatedBy": "4.21.3"
+}

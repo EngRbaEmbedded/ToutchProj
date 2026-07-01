@@ -1,0 +1,2 @@
+D:/Users/f79664d/Desktop/ToutchProj/ButtLED_v02/TouchGFX/generated/images/src/BitmapDatabase.cpp:53:37:const touchgfx::Bitmap::BitmapData* BitmapDatabase::getInstance()	0	static
+D:/Users/f79664d/Desktop/ToutchProj/ButtLED_v02/TouchGFX/generated/images/src/BitmapDatabase.cpp:58:10:uint16_t BitmapDatabase::getInstanceSize()	0	static

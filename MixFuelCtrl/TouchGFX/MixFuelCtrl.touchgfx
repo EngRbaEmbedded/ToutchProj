@@ -1,0 +1,228 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "Components": [
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper1",
+            "Width": 240,
+            "Height": 320,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\alternate_theme_images_backgrounds_240x320_puzzle.png",
+            "LockBitmapToCenter": true,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 120.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper2",
+            "X": -76,
+            "Width": 152,
+            "Height": 320,
+            "LockPosition": true,
+            "UseAnimation": true,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\alternate_theme_images_dividers_vertical_medium_thick_neutral.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 72.0,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 76.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "TextureMapper",
+            "Name": "textureMapper3",
+            "X": 164,
+            "Width": 152,
+            "Height": 320,
+            "LockPosition": true,
+            "UseAnimation": true,
+            "RenderingAlgorithm": "Nearest-neighbor",
+            "FileNameImage": "__generated\\alternate_theme_images_dividers_vertical_medium_thick_neutral.png",
+            "LockBitmapToCenter": true,
+            "XBitmapPosition": 72.0,
+            "Scale": 1.0,
+            "LockOrigoToCenter": true,
+            "XOrigo": 76.0,
+            "YOrigo": 160.0,
+            "ZOrigo": 1000.0,
+            "CameraDistance": 1000.0
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 60,
+            "Y": 167,
+            "Width": 120,
+            "Height": 120,
+            "RelativeFilename": "mix.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1",
+            "X": 84,
+            "Y": 280,
+            "Width": 138,
+            "Height": 36,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_small_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_small_round_normal.png",
+            "TextId": "__SingleUse_5UOM",
+            "ReleasedColor": {
+              "Red": 5,
+              "Green": 149,
+              "Blue": 168
+            },
+            "PressedColor": {
+              "Red": 16,
+              "Green": 29,
+              "Blue": 130
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\small_round_normal.json"
+          },
+          {
+            "Type": "TextProgress",
+            "Name": "textProgress1",
+            "X": 33,
+            "Y": 126,
+            "Width": 175,
+            "Height": 50,
+            "NumberOfDecimals": 1,
+            "TextId": "__SingleUse_ZOXK",
+            "Color": {
+              "Red": 46,
+              "Green": 78,
+              "Blue": 86
+            },
+            "Preset": "alternate_theme\\presets\\textprogress\\rounded.json",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_textprogress_backgrounds_rounded_light.png",
+            "IndicatorPositionX": 12,
+            "IndicatorPositionY": 10,
+            "IndicatorPositionWidth": 150,
+            "IndicatorPositionHeight": 30,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 55,
+            "Y": 94,
+            "Width": 131,
+            "Height": 32,
+            "TextId": "__SingleUse_RT4X",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 46,
+              "Green": 78,
+              "Blue": 86
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 17,
+            "Y": 284,
+            "Width": 57,
+            "Height": 32,
+            "TextId": "__SingleUse_QBIB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 5,
+              "Green": 149,
+              "Blue": 168
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1",
+            "Y": 33,
+            "Width": 240,
+            "Height": 50,
+            "Color": {
+              "Red": 68,
+              "Green": 101,
+              "Blue": 125
+            },
+            "BorderColor": {
+              "Red": 52,
+              "Green": 94,
+              "Blue": 116
+            },
+            "BorderSize": 5
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "MixFuelCtrl",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F429/439",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../STM32F429I_DISCO_REV_D01.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "Vector"
+    ]
+  },
+  "Version": "4.21.3",
+  "CreatedBy": "4.21.3"
+}
